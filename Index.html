@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="en">
+        <meta name="viewpoint" content="width=device-width, initial-scale=1.0">
+        <title>Navigation Bar</title>
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+            body{
+                background-color: grey;
+                color: azure;
+                font-family:sans-serif;
+            }
+            /* Navbar style */
+            .navbar{
+                display: flex;
+                justify-content:
+                space-between;
+                align-items: center;
+                background-color: aqua;
+                padding: 1rem 2rem;
+                position: relative;
+            }
+         /* Logo style */
+         .logo {
+            color: beige;
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-decoration: none;
+         }
+         /* Navigation Links
+         (Desktop Default) */
+         .navbar-2{
+            display: flex;
+            list-style: none;
+            gap: 1.5rem;
+            align-items: center;
+         }
+         .nav-item .nav-link {
+            color: brown;
+            text-decoration: none;
+            font-size: 1rem;
+            transition: color0.3s ease;
+         }
+         .nav-item .navlinks:hoverv{
+            color: blueviolet;
+         }
+        </style>
+    </head>
+    <body>
+     <nav class="navbar">
+        <a class="logo" href="#">Felicia</a>
+        <!-- Creating Navigation Bar -->
+        <ul class="navbar-2" id="navbar-2">
+            <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+            <li class="nav-item"><a class= "nav-link" href="#">About</a></li>
+            <li class="nav-item"><a class= "nav-link" href="#">Contact</a></li>
+            <li class="nav-item"><a class= "nav-link" href="#">Service</a></li>
+            <li class="nav-item"><a class= "nav-link" href="#">Business</a></li>
+
+        </ul>
+        <!-- Hamburger menu for mobile navigation -->
+        <div class="hamburger" id="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+     </nav>
+    </body>
+</html>    
